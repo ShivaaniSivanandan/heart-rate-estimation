@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
+
+# Mac
+.DS_Store
+
+# Data
+data/
+
+# Generated samples
+processed/
+
+# Model weights
+best_model.pth
+
+# Generated CSVs
+results/*.csv
+
+# Keep plots
+!results/actual_vs_predicted.png
+!results/loss_curve.png
+
+# Jupyter
+.ipynb_checkpoints/
